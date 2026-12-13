@@ -15,12 +15,12 @@ const TermsConditions = () => {
           <div className="prose prose-lg max-w-none">
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Acceptance of Terms</h2>
             <p className="mb-6 text-gray-600">
-              By accessing and using RentWheel's car rental services, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our services.
+              By accessing and using LetzWheelz's car rental services, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our services.
             </p>
 
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Rental Eligibility</h2>
             <p className="mb-4 text-gray-600">
-              To rent a vehicle from RentWheel, you must:
+              To rent a vehicle from LetzWheelz, you must:
             </p>
             <ul className="mb-6 space-y-2 text-gray-600 list-disc list-inside">
               <li>Be at least 21 years old (25 for luxury or exotic vehicles)</li>
@@ -84,7 +84,7 @@ const TermsConditions = () => {
 
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Vehicle Damage and Accidents</h2>
             <p className="mb-6 text-gray-600">
-              In case of an accident or damage to the vehicle, you must immediately contact RentWheel and local authorities if necessary. Failure to report incidents promptly may result in additional charges. You are responsible for all repair costs above the deductible unless the damage is covered by insurance.
+              In case of an accident or damage to the vehicle, you must immediately contact LetzWheelz and local authorities if necessary. Failure to report incidents promptly may result in additional charges. You are responsible for all repair costs above the deductible unless the damage is covered by insurance.
             </p>
 
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Fuel Policy</h2>
@@ -114,7 +114,7 @@ const TermsConditions = () => {
 
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Limitation of Liability</h2>
             <p className="mb-6 text-gray-600">
-              RentWheel's liability is limited to the value of the rented vehicle. We are not liable for indirect, incidental, or consequential damages, including loss of use, lost profits, or personal injury unless caused by our gross negligence.
+              LetzWheelz's liability is limited to the value of the rented vehicle. We are not liable for indirect, incidental, or consequential damages, including loss of use, lost profits, or personal injury unless caused by our gross negligence.
             </p>
 
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Governing Law</h2>
@@ -124,14 +124,14 @@ const TermsConditions = () => {
 
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Changes to Terms</h2>
             <p className="mb-6 text-gray-600">
-              RentWheel reserves the right to modify these Terms and Conditions at any time. Changes will be effective immediately upon posting on our website. Continued use of our services constitutes acceptance of the modified terms.
+              LetzWheelz reserves the right to modify these Terms and Conditions at any time. Changes will be effective immediately upon posting on our website. Continued use of our services constitutes acceptance of the modified terms.
             </p>
 
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Contact Information</h2>
             <div className="p-4 rounded-lg bg-gray-50">
               <p className="text-gray-600">
-                <strong>Customer Service:</strong> 1-800-RENTWHEEL<br />
-                <strong>Email:</strong> support@rentwheel.com<br />
+                <strong>Customer Service:</strong> 1-800-LETZWHEELZ<br />
+                <strong>Email:</strong> support@letzwheelz.com<br />
                 <strong>Emergency:</strong> 1-888-RENT-HELP<br />
                 <strong>Address:</strong> 123 Car Rental Street, Auto City, AC 12345
               </p>

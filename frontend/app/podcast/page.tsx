@@ -7,7 +7,7 @@ const Podcast = () => {
     description: "We dive deep into how electric vehicles are changing the car rental landscape, featuring insights from industry leaders and EV experts.",
     duration: "45 min",
     date: "December 18, 2024",
-    host: "RentWheel Team",
+    host: "LetzWheelz Team",
     image: "/hero.png",
     audioUrl: "#"
   };
@@ -64,7 +64,7 @@ const Podcast = () => {
     <div className="min-h-screen py-12 bg-gray-50">
       <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
         <div className="mb-12 text-center">
-          <h1 className="mb-4 text-4xl font-bold text-gray-900">RentWheel Podcast</h1>
+          <h1 className="mb-4 text-4xl font-bold text-gray-900">LetzWheelz Podcast</h1>
           <p className="text-lg text-gray-600">
             Your go-to source for car rental insights, travel tips, and industry trends.
             Hit the road with expert advice and entertaining stories.

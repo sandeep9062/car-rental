@@ -112,7 +112,7 @@ const Events = () => {
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Host Your Event With Us</h2>
             <p className="mb-6 text-gray-600">
               Looking for a venue or transportation solutions for your next event?
-              RentWheel offers comprehensive event support services including vehicle fleets,
+              LetzWheelz offers comprehensive event support services including vehicle fleets,
               chauffeur services, and special event packages.
             </p>
             <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">

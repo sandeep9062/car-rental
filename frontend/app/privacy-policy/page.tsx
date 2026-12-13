@@ -15,7 +15,7 @@ const PrivacyPolicy = () => {
           <div className="prose prose-lg max-w-none">
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Introduction</h2>
             <p className="mb-6 text-gray-600">
-              At RentWheel, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our car rental services and website.
+              At LetzWheelz, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our car rental services and website.
             </p>
 
             <h2 className="mb-4 text-2xl font-bold text-gray-900">Information We Collect</h2>
@@ -111,8 +111,8 @@ const PrivacyPolicy = () => {
             </p>
             <div className="p-4 rounded-lg bg-gray-50">
               <p className="text-gray-600">
-                <strong>Email:</strong> privacy@rentwheel.com<br />
-                <strong>Phone:</strong> 1-800-RENTWHEEL<br />
+                <strong>Email:</strong> privacy@letzwheelz.com<br />
+                <strong>Phone:</strong> 1-800-LETZWHEELZ<br />
                 <strong>Address:</strong> 123 Car Rental Street, Auto City, AC 12345
               </p>
             </div>

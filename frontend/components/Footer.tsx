@@ -4,12 +4,18 @@ import Link from "next/link";
 import { footerLinks } from "@constants";
 
 const Footer = () => (
-  <footer className='flex flex-col mt-5 border-t border-gray-100 text-black-100'>
-    <div className='flex flex-wrap justify-between gap-5 px-6 py-10 max-md:flex-col sm:px-16'>
-      <div className='flex flex-col items-start justify-start gap-6'>
-        <Image src='/logo.svg' alt='logo' width={118} height={18} className='object-contain' />
-        <p className='text-base text-gray-700'>
-          RentWheel 2025 <br />
+  <footer className="flex flex-col mt-5 border-t border-gray-100 text-black-100">
+    <div className="flex flex-wrap justify-between gap-5 px-6 py-10 max-md:flex-col sm:px-16">
+      <div className="flex flex-col items-start justify-start gap-6">
+        <Image
+          src="/logo.svg"
+          alt="logo"
+          width={118}
+          height={18}
+          className="object-contain"
+        />
+        <p className="text-base text-gray-700">
+          LetzWheelz 202 <br />
           All Rights Reserved &copy;
         </p>
       </div>
@@ -34,8 +40,8 @@ const Footer = () => (
       </div>
     </div>
 
-    <div className='flex flex-wrap items-center justify-between px-6 py-10 mt-10 border-t border-gray-100 sm:px-16'>
-      <p>@2025 RentWheel. All rights reserved</p>
+    <div className="flex flex-wrap items-center justify-between px-6 py-10 mt-10 border-t border-gray-100 sm:px-16">
+      <p>@2025 LetzWheelz. All rights reserved</p>
 
       <div className="footer__copyrights-link">
         <Link href="/privacy-policy" className="text-gray-500">

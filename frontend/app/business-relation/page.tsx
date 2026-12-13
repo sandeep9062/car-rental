@@ -15,7 +15,7 @@ const BusinessRelation = () => {
           <div className="p-8 bg-white rounded-lg shadow-md">
             <h2 className="mb-6 text-2xl font-bold text-gray-900">Our Approach</h2>
             <p className="mb-4 text-gray-600">
-              At RentWheel, we believe in building lasting relationships based on trust,
+              At LetzWheelz, we believe in building lasting relationships based on trust,
               mutual respect, and shared success. Our business relations team works
               closely with partners, suppliers, and stakeholders to create win-win
               situations for all involved parties.

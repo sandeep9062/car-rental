@@ -5,7 +5,7 @@ import { AuthProvider } from "@context/AuthContext";
 import { Toaster } from "sonner";
 
 export const metadata = {
-  title: "RentWheel",
+  title: "LetzWheelz",
   description: "Your go-to platform for renting quality cars effortlessly",
 };
 

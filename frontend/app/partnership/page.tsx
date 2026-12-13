@@ -7,7 +7,7 @@ const Partnership = () => {
         <div className="mb-12 text-center">
           <h1 className="mb-4 text-4xl font-bold text-gray-900">Partnership Program</h1>
           <p className="text-lg text-gray-600">
-            Join our network of partners and grow your business with RentWheel.
+            Join our network of partners and grow your business with LetzWheelz.
           </p>
         </div>
 

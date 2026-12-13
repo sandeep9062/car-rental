@@ -47,7 +47,7 @@ const InviteFriend = () => {
             Invite a Friend
           </h1>
           <p className="text-lg text-gray-600">
-            Share RentWheel with your friends and family. Both you and your
+            Share LetzWheelz with your friends and family. Both you and your
             friends get rewards when they make their first booking!
           </p>
         </div>
@@ -89,7 +89,7 @@ const InviteFriend = () => {
                 <strong>Your referral link:</strong>
                 <br />
                 <code className="px-2 py-1 text-xs bg-blue-100 rounded">
-                  https://rentwheel.com/ref/your-code
+                  https://letzwheelz.com/ref/your-code
                 </code>
               </p>
             </div>
@@ -194,7 +194,7 @@ const InviteFriend = () => {
             <h2 className="mb-4 text-2xl font-bold">Join Our Community</h2>
             <p className="mb-8 text-blue-100">
               Over 10,000 satisfied customers have already joined through our
-              referral program. Help us grow and share the RentWheel experience!
+              referral program. Help us grow and share the LetzWheelz experience!
             </p>
             <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
               <div>
