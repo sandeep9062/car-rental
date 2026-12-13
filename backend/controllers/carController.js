@@ -56,9 +56,19 @@ const createCar = asyncHandler(async (req, res) => {
     highway_mpg,
     make,
     model,
+    price,
     transmission,
     year,
   } = req.body;
+
+  // Collect uploaded image URLs (Cloudinary paths from multer)
+  const imageUrls = [];
+  if (req.files && req.files.images) {
+    const files = Array.isArray(req.files.images) ? req.files.images : [req.files.images];
+    for (const file of files) {
+      if (file.path) imageUrls.push(file.path);
+    }
+  }
 
   // Basic validation
   if (
@@ -72,6 +82,7 @@ const createCar = asyncHandler(async (req, res) => {
     highway_mpg === undefined || highway_mpg === null ||
     !make ||
     !model ||
+    price === undefined || price === null ||
     !transmission ||
     year === undefined || year === null
   ) {
@@ -90,8 +101,10 @@ const createCar = asyncHandler(async (req, res) => {
     highway_mpg: Number(highway_mpg),
     make,
     model,
+    price: Number(price),
     transmission,
     year: Number(year),
+    images: imageUrls,
   });
 
   res.status(201).json({

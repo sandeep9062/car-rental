@@ -14,6 +14,8 @@ const carSchema = new mongoose.Schema(
     model: { type: String, required: true, index: true },
     transmission: { type: String, required: true },
     year: { type: Number, required: true, index: true },
+    price: { type: Number, required: true }, // Price in Indian Rupees (₹)
+    images: { type: [String], default: [] }, // Cloudinary image URLs
   },
   {
     timestamps: true,

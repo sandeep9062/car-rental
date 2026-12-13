@@ -15,6 +15,8 @@ export interface CarProps {
   model: string;
   transmission: string;
   year: number;
+  price: number; // Price in Indian Rupees (₹)
+  images?: string[]; // Cloudinary image URLs
 }
 
 export interface FilterProps {

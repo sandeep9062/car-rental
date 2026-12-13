@@ -3,7 +3,7 @@ import Image from "next/image";
 
 import { Dialog, Transition } from "@headlessui/react";
 import { CarProps } from "@types";
-import { generateCarImageUrl, calculateCarRent } from "@utils";
+import { generateCarImageUrl } from "@utils";
 import CustomButton from "./CustomButton";
 
 interface CarDetailsProps {
@@ -12,8 +12,14 @@ interface CarDetailsProps {
   car: CarProps;
 }
 
-const CarDetails = ({ isOpen, closeModal, car }: CarDetailsProps) => (
-  <>
+const CarDetails = ({ isOpen, closeModal, car }: CarDetailsProps) => {
+  const mainImage = car.images?.[0] || generateCarImageUrl(car);
+  const image2 = car.images?.[1] || generateCarImageUrl(car, "29");
+  const image3 = car.images?.[2] || generateCarImageUrl(car, "33");
+  const image4 = car.images?.[3] || generateCarImageUrl(car, "13");
+
+  return (
+    <>
     <Transition appear show={isOpen} as={Fragment}>
       <Dialog as='div' className='relative z-10' onClose={closeModal}>
         <Transition.Child
@@ -80,17 +86,17 @@ const CarDetails = ({ isOpen, closeModal, car }: CarDetailsProps) => (
                       {car.make} {car.model}
                     </h3>
                     <div className='flex items-center justify-center gap-2'>
+                      <span className='text-[14px] leading-[17px] font-semibold text-primary-blue'>₹</span>
                       <span className='text-4xl font-extrabold text-primary-blue'>
-                        ${calculateCarRent(car.city_mpg, car.year)}
+                        {car.price}
                       </span>
-                      <span className='text-lg text-gray-500'>/day</span>
                     </div>
                   </div>
 
                   {/* Main car image */}
                   <div className='relative w-full h-64 mb-6 bg-center bg-cover shadow-lg rounded-2xl bg-pattern'>
                     <Image
-                      src={generateCarImageUrl(car)}
+                      src={mainImage}
                       alt={`${car.make} ${car.model}`}
                       fill
                       priority
@@ -137,7 +143,7 @@ const CarDetails = ({ isOpen, closeModal, car }: CarDetailsProps) => (
                   <div className='grid grid-cols-3 gap-3 mb-6'>
                     <div className='relative w-full h-24 rounded-lg shadow-sm bg-primary-blue-100'>
                       <Image
-                        src={generateCarImageUrl(car, "29")}
+                        src={image2}
                         alt={`${car.make} ${car.model} view 1`}
                         fill
                         priority
@@ -146,7 +152,7 @@ const CarDetails = ({ isOpen, closeModal, car }: CarDetailsProps) => (
                     </div>
                     <div className='relative w-full h-24 rounded-lg shadow-sm bg-primary-blue-100'>
                       <Image
-                        src={generateCarImageUrl(car, "33")}
+                        src={image3}
                         alt={`${car.make} ${car.model} view 2`}
                         fill
                         priority
@@ -155,7 +161,7 @@ const CarDetails = ({ isOpen, closeModal, car }: CarDetailsProps) => (
                     </div>
                     <div className='relative w-full h-24 rounded-lg shadow-sm bg-primary-blue-100'>
                       <Image
-                        src={generateCarImageUrl(car, "13")}
+                        src={image4}
                         alt={`${car.make} ${car.model} view 3`}
                         fill
                         priority
@@ -219,6 +225,7 @@ const CarDetails = ({ isOpen, closeModal, car }: CarDetailsProps) => (
       </Dialog>
     </Transition>
   </>
-);
+  );
+};
 
 export default CarDetails;

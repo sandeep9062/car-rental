@@ -25,6 +25,7 @@ const AddCarModal: React.FC<AddCarModalProps> = ({ isOpen, onClose, onCarAdded }
     highway_mpg: 0,
     make: '',
     model: '',
+    price: 0,
     transmission: '',
     year: new Date().getFullYear(),
   });
@@ -37,7 +38,7 @@ const AddCarModal: React.FC<AddCarModalProps> = ({ isOpen, onClose, onCarAdded }
     const { name, value } = e.target;
     setFormData(prev => ({
       ...prev,
-      [name]: name.includes('mpg') || name.includes('cylinders') || name === 'year' || name === 'displacement'
+      [name]: name.includes('mpg') || name.includes('cylinders') || name === 'year' || name === 'displacement' || name === 'price'
         ? Number(value)
         : value
     }));
@@ -64,6 +65,7 @@ const AddCarModal: React.FC<AddCarModalProps> = ({ isOpen, onClose, onCarAdded }
         highway_mpg: 0,
         make: '',
         model: '',
+        price: 0,
         transmission: '',
         year: new Date().getFullYear(),
       });
@@ -149,6 +151,22 @@ const AddCarModal: React.FC<AddCarModalProps> = ({ isOpen, onClose, onCarAdded }
                         value={formData.model}
                         onChange={handleInputChange}
                         required
+                        className="block w-full px-3 py-2 mt-1 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary-blue focus:border-primary-blue"
+                      />
+                    </div>
+
+                    <div>
+                      <label htmlFor="price" className="block text-sm font-medium text-gray-700">
+                        Price (₹) *
+                      </label>
+                      <input
+                        type="number"
+                        id="price"
+                        name="price"
+                        value={formData.price}
+                        onChange={handleInputChange}
+                        required
+                        min="0"
                         className="block w-full px-3 py-2 mt-1 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-primary-blue focus:border-primary-blue"
                       />
                     </div>
