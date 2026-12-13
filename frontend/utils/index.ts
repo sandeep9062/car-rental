@@ -1,5 +1,9 @@
 import { CarProps, FilterProps, CarsResponse, AuthResponse, RegisterData, LoginData } from "@types";
 
+// Base URL of the backend API. Configurable via NEXT_PUBLIC_API_URL env var
+// so the same frontend works in development and production without code changes.
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:9000";
+
 export const calculateCarRent = (city_mpg: number, year: number) => {
   const basePricePerDay = 50; // Base rental price per day in dollars
   const mileageFactor = 0.1; // Additional rate per mile driven
@@ -52,9 +56,7 @@ export async function fetchCars(filters: FilterProps): Promise<CarsResponse> {
   if (limit) params.append('limit', limit.toString());
   if (fuel) params.append('fuel_type', fuel);
 
-  const response = await fetch(
-    `http://localhost:9000/api/cars?${params.toString()}`
-  );
+  const response = await fetch(`${API_URL}/api/cars?${params.toString()}`);
 
   // Parse the response as JSON
   const result: CarsResponse = await response.json();
@@ -78,7 +80,7 @@ export const generateCarImageUrl = (car: CarProps, angle?: string) => {
 }
 
 export const registerUser = async (data: RegisterData): Promise<AuthResponse> => {
-  const response = await fetch('http://localhost:9000/api/auth/register', {
+  const response = await fetch(`${API_URL}/api/auth/register`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -97,7 +99,7 @@ export const registerUser = async (data: RegisterData): Promise<AuthResponse> =>
 };
 
 export const loginUser = async (data: LoginData): Promise<AuthResponse> => {
-  const response = await fetch('http://localhost:9000/api/auth/login', {
+  const response = await fetch(`${API_URL}/api/auth/login`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -116,7 +118,7 @@ export const loginUser = async (data: LoginData): Promise<AuthResponse> => {
 };
 
 export const logoutUser = async () => {
-  const response = await fetch('http://localhost:9000/api/auth/logout', {
+  const response = await fetch(`${API_URL}/api/auth/logout`, {
     method: 'POST',
     credentials: 'include',
   });
@@ -128,7 +130,7 @@ export const logoutUser = async () => {
 
 export const createCar = async (carData: Omit<CarProps, 'id'>): Promise<{ car: CarProps; message: string }> => {
   const token = localStorage.getItem('token');
-  const response = await fetch('http://localhost:9000/api/cars', {
+  const response = await fetch(`${API_URL}/api/cars`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
