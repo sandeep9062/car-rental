@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import Link from "next/link";
 import Image from "next/image";
@@ -26,52 +26,49 @@ const NavBar = () => {
     try {
       await logout();
     } catch (error) {
-      console.error('Logout error:', error);
+      console.error("Logout error:", error);
     }
   };
 
   return (
-    <header className='absolute z-10 w-full '>
-      <nav className='max-w-[1440px] mx-auto flex justify-between items-center sm:px-16 px-6 py-4 bg-transparent'>
-        <Link href='/' className='flex items-center justify-center'>
-          <Image
-            src='/logo.svg'
-            alt='logo'
-            width={118}
-            height={18}
-            className='object-contain'
-          />
+    <header className="absolute z-10 w-full ">
+      <nav className="max-w-[1440px] mx-auto flex justify-between items-center sm:px-16 px-6 py-4 bg-transparent">
+        <Link href="/" className="flex items-center justify-center">
+          LetzWheelz
         </Link>
 
-        <div className='flex items-center gap-4'>
+        <div className="flex items-center gap-4">
           {user ? (
             <>
-              <span className='text-white'>Welcome, {user.name}</span>
+              <span className="text-white">Welcome, {user.name}</span>
               <CustomButton
-                title='Add Car'
-                btnType='button'
-                containerStyles='text-primary-blue rounded-full bg-white min-w-[130px]'
+                title="Add Car"
+                btnType="button"
+                containerStyles="text-primary-blue rounded-full bg-white min-w-[130px]"
                 handleClick={handleAddCarClick}
               />
               <CustomButton
-                title='Logout'
-                btnType='button'
-                containerStyles='text-primary-blue rounded-full bg-white min-w-[130px]'
+                title="Logout"
+                btnType="button"
+                containerStyles="text-primary-blue rounded-full bg-white min-w-[130px]"
                 handleClick={handleLogout}
               />
             </>
           ) : (
             <CustomButton
-              title='Sign in'
-              btnType='button'
-              containerStyles='text-primary-blue rounded-full bg-white min-w-[130px]'
+              title="Sign in"
+              btnType="button"
+              containerStyles="text-primary-blue rounded-full bg-white min-w-[130px]"
               handleClick={handleSignInClick}
             />
           )}
         </div>
       </nav>
 
-      <SignInModal isOpen={isSignInModalOpen} onClose={() => setIsSignInModalOpen(false)} />
+      <SignInModal
+        isOpen={isSignInModalOpen}
+        onClose={() => setIsSignInModalOpen(false)}
+      />
       <AddCarModal
         isOpen={isAddCarModalOpen}
         onClose={() => setIsAddCarModalOpen(false)}

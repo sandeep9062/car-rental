@@ -6,7 +6,6 @@ import { Fragment } from 'react';
 import { useAuth } from '@context/AuthContext';
 import { RegisterData, LoginData } from '@types';
 import { toast } from 'sonner';
-import Image from 'next/image';
 
 interface SignInModalProps {
   isOpen: boolean;
@@ -110,18 +109,10 @@ const SignInModal: React.FC<SignInModalProps> = ({ isOpen, onClose }) => {
               leaveTo="opacity-0 scale-95"
             >
               <Dialog.Panel className="relative w-full max-w-md max-h-[90vh] overflow-y-auto transform rounded-3xl bg-gradient-to-br from-white to-primary-blue-100 shadow-2xl transition-all flex flex-col">
-                {/* Header with car logo */}
+                {/* Header with brand name */}
                 <div className="relative p-6 bg-primary-blue rounded-t-3xl">
                   <div className="flex items-center justify-center mb-4">
-                    <div className="p-3 bg-white rounded-full shadow-lg">
-                      <Image
-                        src="/car-logo.svg"
-                        alt="Car Rental Logo"
-                        width={32}
-                        height={32}
-                        className="w-8 h-8"
-                      />
-                    </div>
+                    <span className="text-2xl font-bold text-white">LetzWheelz</span>
                   </div>
                   <h2 className="mb-2 text-2xl font-bold text-center text-white">
                     {isLogin ? 'Welcome Back!' : 'Join Our Fleet'}
